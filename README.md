@@ -1,5 +1,4 @@
 # Campus Access Pass
-<<<<<<< Updated upstream
 A role-based campus resource access management system that allows students to request access to campus facilities, authorized approvers to review requests, and verifiers to validate time-limited access passes.
 
 # Problem Statement
@@ -233,4 +232,4 @@ npm run lint    # oxlint (0 warnings, 0 errors)
 - Frontend role checks are UI-only; all authorization is enforced by the backend.
 - `VITE_*` variables are embedded in the client bundle — never put secrets in them.
 - The verify endpoint requires VERIFIER/ADMIN role; students cannot call it.
->>>>>>> Stashed changes
+
